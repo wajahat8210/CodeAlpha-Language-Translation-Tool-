@@ -1,0 +1,10 @@
+requirements = '''
+gradio
+transformers
+torch
+sentencepiece
+gtts
+'''
+
+with open("ai_translation_tool/requirements.txt", "w") as f:
+    f.write(requirements)
